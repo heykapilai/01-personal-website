@@ -12,6 +12,10 @@ python3 -m http.server
 
 Then visit `http://localhost:8000`.
 
+## Live Site
+
+https://heykapilai.github.io/01-personal-website/
+
 ## Deploy
 
 GitHub Pages from the `main` branch root (Settings → Pages → Source: `main`, `/root`).
